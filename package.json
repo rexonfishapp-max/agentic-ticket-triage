@@ -4,6 +4,9 @@
   "private": true,
   "type": "module",
   "description": "Agentic AI support ticket triage dashboard for managed services operations.",
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "scripts": {
     "dev": "concurrently \"vite --host 127.0.0.1\" \"tsx watch server/index.ts\"",
     "build": "tsc -b && vite build",
